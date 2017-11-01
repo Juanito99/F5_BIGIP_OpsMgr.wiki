@@ -6,7 +6,7 @@ _If you are here to look for documentation, please take a look in this [PDF](htt
 * 2017-10-30
 *  Sealed the MP, that offers advantages when using it.
 * 2017-11-01
-** Added support for a custom Port when using REST queries. More information can be found in the documentation.
+* * Added support for a custom Port when using REST queries. More information can be found in the documentation.
 
 ***
 
