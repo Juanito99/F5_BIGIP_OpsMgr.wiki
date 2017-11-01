@@ -1,6 +1,4 @@
-## Welcome to the F5_BIGIP_OpsMgr wiki!
-
-if you are here to look for documentation, please take a look in this [PDF](https://github.com/Juanito99/F5_BIGIP_OpsMgr/blob/master/Documentation/Monitor_F5_BIGIP_with_OpsMgr.pdf). - Maybe later I'll move it to here.
+_If you are here to look for documentation, please take a look in this [PDF](https://github.com/Juanito99/F5_BIGIP_OpsMgr/blob/master/Documentation/Monitor_F5_BIGIP_with_OpsMgr.pdf). - Maybe later I'll move it to here._
 
 ***
 
