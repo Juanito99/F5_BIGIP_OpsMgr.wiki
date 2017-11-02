@@ -13,6 +13,7 @@ Sealed the MP, that offers advantages when using it.
 ## Plans / Ideas
 * Adding a monitor for the 'Monitoring Server' itself. It will inform if the files which are used for discovery and health state become stale
 * Making alert messages more user friendly. E.g. Instead saying that the color is now 'red' telling it is 'not reachable'.
+* Adding SNMP Trap receiver to show alerts send by F5.
 
 
 
